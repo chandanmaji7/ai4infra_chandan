@@ -1,0 +1,10 @@
+# Terraform local/build artifacts
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfplan
+*tfplan
+
+# Optional local outputs
+plan-output.txt

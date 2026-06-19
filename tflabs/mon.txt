@@ -1,0 +1,554 @@
+05:15:48  [PASS]  DB port 5432 reachable
+05:15:50  [PASS]  DB port 5432 reachable
+05:15:53  [PASS]  DB port 5432 reachable
+05:15:55  [PASS]  DB port 5432 reachable
+05:15:58  [PASS]  DB port 5432 reachable
+05:16:00  [PASS]  DB port 5432 reachable
+05:16:03  [PASS]  DB port 5432 reachable
+05:16:05  [PASS]  DB port 5432 reachable
+05:16:08  [PASS]  DB port 5432 reachable
+05:16:10  [PASS]  DB port 5432 reachable
+05:16:13  [PASS]  DB port 5432 reachable
+05:16:15  [PASS]  DB port 5432 reachable
+05:16:18  [PASS]  DB port 5432 reachable
+05:16:20  [PASS]  DB port 5432 reachable
+05:16:23  [PASS]  DB port 5432 reachable
+05:16:25  [PASS]  DB port 5432 reachable
+05:16:28  [PASS]  DB port 5432 reachable
+05:16:30  [PASS]  DB port 5432 reachable
+05:16:33  [PASS]  DB port 5432 reachable
+05:16:35  [PASS]  DB port 5432 reachable
+05:16:38  [PASS]  DB port 5432 reachable
+05:16:40  [PASS]  DB port 5432 reachable
+05:16:43  [PASS]  DB port 5432 reachable
+05:16:45  [PASS]  DB port 5432 reachable
+05:16:48  [PASS]  DB port 5432 reachable
+05:16:50  [PASS]  DB port 5432 reachable
+05:16:53  [PASS]  DB port 5432 reachable
+05:16:55  [PASS]  DB port 5432 reachable
+05:16:58  [PASS]  DB port 5432 reachable
+05:17:00  [PASS]  DB port 5432 reachable
+05:17:03  [PASS]  DB port 5432 reachable
+05:17:06  [PASS]  DB port 5432 reachable
+05:17:08  [PASS]  DB port 5432 reachable
+05:17:11  [PASS]  DB port 5432 reachable
+05:17:13  [FAIL]  DB port 5432 UNREACHABLE
+05:17:16  [FAIL]  DB port 5432 UNREACHABLE
+05:17:21  [FAIL]  DB port 5432 UNREACHABLE
+05:17:24  [FAIL]  DB port 5432 UNREACHABLE
+05:17:29  [FAIL]  DB port 5432 UNREACHABLE
+05:17:32  [FAIL]  DB port 5432 UNREACHABLE
+05:17:37  [FAIL]  DB port 5432 UNREACHABLE
+05:17:40  [FAIL]  DB port 5432 UNREACHABLE
+05:17:45  [FAIL]  DB port 5432 UNREACHABLE
+05:17:48  [FAIL]  DB port 5432 UNREACHABLE
+05:17:53  [FAIL]  DB port 5432 UNREACHABLE
+05:17:56  [FAIL]  DB port 5432 UNREACHABLE
+05:18:01  [FAIL]  DB port 5432 UNREACHABLE
+05:18:04  [FAIL]  DB port 5432 UNREACHABLE
+05:18:10  [FAIL]  DB port 5432 UNREACHABLE
+05:18:12  [FAIL]  DB port 5432 UNREACHABLE
+05:18:18  [FAIL]  DB port 5432 UNREACHABLE
+05:18:20  [FAIL]  DB port 5432 UNREACHABLE
+05:18:26  [FAIL]  DB port 5432 UNREACHABLE
+05:18:28  [FAIL]  DB port 5432 UNREACHABLE
+05:18:34  [FAIL]  DB port 5432 UNREACHABLE
+05:18:36  [FAIL]  DB port 5432 UNREACHABLE
+05:18:42  [FAIL]  DB port 5432 UNREACHABLE
+05:18:44  [FAIL]  DB port 5432 UNREACHABLE
+05:18:50  [FAIL]  DB port 5432 UNREACHABLE
+05:18:52  [FAIL]  DB port 5432 UNREACHABLE
+05:18:58  [FAIL]  DB port 5432 UNREACHABLE
+05:19:00  [FAIL]  DB port 5432 UNREACHABLE
+05:19:06  [FAIL]  DB port 5432 UNREACHABLE
+05:19:08  [FAIL]  DB port 5432 UNREACHABLE
+05:19:14  [FAIL]  DB port 5432 UNREACHABLE
+05:19:16  [FAIL]  DB port 5432 UNREACHABLE
+05:19:22  [FAIL]  DB port 5432 UNREACHABLE
+05:19:24  [FAIL]  DB port 5432 UNREACHABLE
+05:19:30  [FAIL]  DB port 5432 UNREACHABLE
+05:19:32  [FAIL]  DB port 5432 UNREACHABLE
+05:19:38  [FAIL]  DB port 5432 UNREACHABLE
+05:19:40  [FAIL]  DB port 5432 UNREACHABLE
+05:19:46  [FAIL]  DB port 5432 UNREACHABLE
+05:19:48  [FAIL]  DB port 5432 UNREACHABLE
+05:19:54  [FAIL]  DB port 5432 UNREACHABLE
+05:19:56  [FAIL]  DB port 5432 UNREACHABLE
+05:20:02  [FAIL]  DB port 5432 UNREACHABLE
+05:20:04  [FAIL]  DB port 5432 UNREACHABLE
+05:20:10  [FAIL]  DB port 5432 UNREACHABLE
+05:20:12  [FAIL]  DB port 5432 UNREACHABLE
+05:20:18  [FAIL]  DB port 5432 UNREACHABLE
+05:20:20  [FAIL]  DB port 5432 UNREACHABLE
+05:20:26  [FAIL]  DB port 5432 UNREACHABLE
+05:20:28  [FAIL]  DB port 5432 UNREACHABLE
+05:20:34  [FAIL]  DB port 5432 UNREACHABLE
+05:20:36  [FAIL]  DB port 5432 UNREACHABLE
+05:20:42  [FAIL]  DB port 5432 UNREACHABLE
+05:20:44  [FAIL]  DB port 5432 UNREACHABLE
+05:20:50  [FAIL]  DB port 5432 UNREACHABLE
+05:20:52  [FAIL]  DB port 5432 UNREACHABLE
+05:20:58  [FAIL]  DB port 5432 UNREACHABLE
+05:21:00  [FAIL]  DB port 5432 UNREACHABLE
+05:21:06  [FAIL]  DB port 5432 UNREACHABLE
+05:21:08  [FAIL]  DB port 5432 UNREACHABLE
+05:21:14  [FAIL]  DB port 5432 UNREACHABLE
+05:21:16  [FAIL]  DB port 5432 UNREACHABLE
+05:21:22  [FAIL]  DB port 5432 UNREACHABLE
+05:21:24  [FAIL]  DB port 5432 UNREACHABLE
+05:21:30  [FAIL]  DB port 5432 UNREACHABLE
+05:21:32  [FAIL]  DB port 5432 UNREACHABLE
+05:21:38  [FAIL]  DB port 5432 UNREACHABLE
+05:21:40  [FAIL]  DB port 5432 UNREACHABLE
+05:21:46  [FAIL]  DB port 5432 UNREACHABLE
+05:21:48  [FAIL]  DB port 5432 UNREACHABLE
+05:21:54  [FAIL]  DB port 5432 UNREACHABLE
+05:21:56  [FAIL]  DB port 5432 UNREACHABLE
+05:22:02  [FAIL]  DB port 5432 UNREACHABLE
+05:22:04  [FAIL]  DB port 5432 UNREACHABLE
+05:22:10  [FAIL]  DB port 5432 UNREACHABLE
+05:22:12  [FAIL]  DB port 5432 UNREACHABLE
+05:22:18  [FAIL]  DB port 5432 UNREACHABLE
+05:22:20  [FAIL]  DB port 5432 UNREACHABLE
+05:22:26  [FAIL]  DB port 5432 UNREACHABLE
+05:22:28  [FAIL]  DB port 5432 UNREACHABLE
+05:22:34  [FAIL]  DB port 5432 UNREACHABLE
+05:22:36  [FAIL]  DB port 5432 UNREACHABLE
+05:22:42  [FAIL]  DB port 5432 UNREACHABLE
+05:22:44  [FAIL]  DB port 5432 UNREACHABLE
+05:22:50  [FAIL]  DB port 5432 UNREACHABLE
+05:22:52  [FAIL]  DB port 5432 UNREACHABLE
+05:22:58  [FAIL]  DB port 5432 UNREACHABLE
+05:23:00  [FAIL]  DB port 5432 UNREACHABLE
+05:23:06  [FAIL]  DB port 5432 UNREACHABLE
+05:23:08  [FAIL]  DB port 5432 UNREACHABLE
+05:23:14  [FAIL]  DB port 5432 UNREACHABLE
+05:23:16  [FAIL]  DB port 5432 UNREACHABLE
+05:23:22  [FAIL]  DB port 5432 UNREACHABLE
+05:23:24  [FAIL]  DB port 5432 UNREACHABLE
+05:23:30  [FAIL]  DB port 5432 UNREACHABLE
+05:23:32  [FAIL]  DB port 5432 UNREACHABLE
+05:23:38  [FAIL]  DB port 5432 UNREACHABLE
+05:23:40  [FAIL]  DB port 5432 UNREACHABLE
+05:23:46  [FAIL]  DB port 5432 UNREACHABLE
+05:23:48  [FAIL]  DB port 5432 UNREACHABLE
+05:23:54  [FAIL]  DB port 5432 UNREACHABLE
+05:23:56  [FAIL]  DB port 5432 UNREACHABLE
+05:24:02  [FAIL]  DB port 5432 UNREACHABLE
+05:24:04  [FAIL]  DB port 5432 UNREACHABLE
+05:24:10  [FAIL]  DB port 5432 UNREACHABLE
+05:24:12  [FAIL]  DB port 5432 UNREACHABLE
+05:24:18  [FAIL]  DB port 5432 UNREACHABLE
+05:24:20  [FAIL]  DB port 5432 UNREACHABLE
+05:24:26  [FAIL]  DB port 5432 UNREACHABLE
+05:24:28  [FAIL]  DB port 5432 UNREACHABLE
+05:24:34  [FAIL]  DB port 5432 UNREACHABLE
+05:24:36  [FAIL]  DB port 5432 UNREACHABLE
+05:24:42  [FAIL]  DB port 5432 UNREACHABLE
+05:24:44  [FAIL]  DB port 5432 UNREACHABLE
+05:24:50  [FAIL]  DB port 5432 UNREACHABLE
+05:24:52  [FAIL]  DB port 5432 UNREACHABLE
+05:24:58  [FAIL]  DB port 5432 UNREACHABLE
+05:25:00  [FAIL]  DB port 5432 UNREACHABLE
+05:25:06  [FAIL]  DB port 5432 UNREACHABLE
+05:25:08  [FAIL]  DB port 5432 UNREACHABLE
+05:25:14  [FAIL]  DB port 5432 UNREACHABLE
+05:25:16  [FAIL]  DB port 5432 UNREACHABLE
+05:25:22  [FAIL]  DB port 5432 UNREACHABLE
+05:25:24  [FAIL]  DB port 5432 UNREACHABLE
+05:25:30  [FAIL]  DB port 5432 UNREACHABLE
+05:25:32  [FAIL]  DB port 5432 UNREACHABLE
+05:25:38  [FAIL]  DB port 5432 UNREACHABLE
+05:25:40  [FAIL]  DB port 5432 UNREACHABLE
+05:25:46  [FAIL]  DB port 5432 UNREACHABLE
+05:25:48  [FAIL]  DB port 5432 UNREACHABLE
+05:25:54  [FAIL]  DB port 5432 UNREACHABLE
+05:25:56  [FAIL]  DB port 5432 UNREACHABLE
+05:26:02  [FAIL]  DB port 5432 UNREACHABLE
+05:26:04  [FAIL]  DB port 5432 UNREACHABLE
+05:26:10  [FAIL]  DB port 5432 UNREACHABLE
+05:26:12  [FAIL]  DB port 5432 UNREACHABLE
+05:26:18  [FAIL]  DB port 5432 UNREACHABLE
+05:26:20  [FAIL]  DB port 5432 UNREACHABLE
+05:26:26  [FAIL]  DB port 5432 UNREACHABLE
+05:26:28  [FAIL]  DB port 5432 UNREACHABLE
+05:26:34  [FAIL]  DB port 5432 UNREACHABLE
+05:26:36  [FAIL]  DB port 5432 UNREACHABLE
+05:26:42  [FAIL]  DB port 5432 UNREACHABLE
+05:26:44  [FAIL]  DB port 5432 UNREACHABLE
+05:26:50  [FAIL]  DB port 5432 UNREACHABLE
+05:26:52  [FAIL]  DB port 5432 UNREACHABLE
+05:26:58  [FAIL]  DB port 5432 UNREACHABLE
+05:27:00  [FAIL]  DB port 5432 UNREACHABLE
+05:27:06  [FAIL]  DB port 5432 UNREACHABLE
+05:27:08  [FAIL]  DB port 5432 UNREACHABLE
+05:27:14  [FAIL]  DB port 5432 UNREACHABLE
+05:27:16  [FAIL]  DB port 5432 UNREACHABLE
+05:27:22  [FAIL]  DB port 5432 UNREACHABLE
+05:27:24  [FAIL]  DB port 5432 UNREACHABLE
+05:27:30  [FAIL]  DB port 5432 UNREACHABLE
+05:27:32  [FAIL]  DB port 5432 UNREACHABLE
+05:27:38  [FAIL]  DB port 5432 UNREACHABLE
+05:27:40  [FAIL]  DB port 5432 UNREACHABLE
+05:27:46  [FAIL]  DB port 5432 UNREACHABLE
+05:27:48  [FAIL]  DB port 5432 UNREACHABLE
+05:27:54  [FAIL]  DB port 5432 UNREACHABLE
+05:27:56  [FAIL]  DB port 5432 UNREACHABLE
+05:28:02  [FAIL]  DB port 5432 UNREACHABLE
+05:28:05  [FAIL]  DB port 5432 UNREACHABLE
+05:28:10  [FAIL]  DB port 5432 UNREACHABLE
+05:28:13  [FAIL]  DB port 5432 UNREACHABLE
+05:28:18  [FAIL]  DB port 5432 UNREACHABLE
+05:28:21  [FAIL]  DB port 5432 UNREACHABLE
+05:28:26  [FAIL]  DB port 5432 UNREACHABLE
+05:28:29  [FAIL]  DB port 5432 UNREACHABLE
+05:28:34  [FAIL]  DB port 5432 UNREACHABLE
+05:28:37  [FAIL]  DB port 5432 UNREACHABLE
+05:28:42  [FAIL]  DB port 5432 UNREACHABLE
+05:28:45  [FAIL]  DB port 5432 UNREACHABLE
+05:28:50  [FAIL]  DB port 5432 UNREACHABLE
+05:28:53  [FAIL]  DB port 5432 UNREACHABLE
+05:28:58  [FAIL]  DB port 5432 UNREACHABLE
+05:29:01  [FAIL]  DB port 5432 UNREACHABLE
+05:29:06  [FAIL]  DB port 5432 UNREACHABLE
+05:29:09  [FAIL]  DB port 5432 UNREACHABLE
+05:29:15  [FAIL]  DB port 5432 UNREACHABLE
+05:29:17  [FAIL]  DB port 5432 UNREACHABLE
+05:29:23  [FAIL]  DB port 5432 UNREACHABLE
+05:29:25  [FAIL]  DB port 5432 UNREACHABLE
+05:29:31  [FAIL]  DB port 5432 UNREACHABLE
+05:29:33  [FAIL]  DB port 5432 UNREACHABLE
+05:29:39  [FAIL]  DB port 5432 UNREACHABLE
+05:29:41  [FAIL]  DB port 5432 UNREACHABLE
+05:29:47  [FAIL]  DB port 5432 UNREACHABLE
+05:29:49  [FAIL]  DB port 5432 UNREACHABLE
+05:29:55  [FAIL]  DB port 5432 UNREACHABLE
+05:29:57  [FAIL]  DB port 5432 UNREACHABLE
+05:30:03  [FAIL]  DB port 5432 UNREACHABLE
+05:30:05  [FAIL]  DB port 5432 UNREACHABLE
+05:30:11  [FAIL]  DB port 5432 UNREACHABLE
+05:30:13  [FAIL]  DB port 5432 UNREACHABLE
+05:30:19  [FAIL]  DB port 5432 UNREACHABLE
+05:30:21  [FAIL]  DB port 5432 UNREACHABLE
+05:30:27  [FAIL]  DB port 5432 UNREACHABLE
+05:30:29  [FAIL]  DB port 5432 UNREACHABLE
+
+--- Connectivity Check ---
+=== Connectivity Check Wed Jun 17 04:50:47 UTC 2026 ===
+  [FAIL]  ping gateway (10.0.0.1)
+  [PASS]  ping DB (10.0.2.10)
+  [FAIL]  ping Internet (8.8.8.8)
+  [PASS]  port 5432 (PostgreSQL)
+  [PASS]  port 80 (HTTP internet)
+  [PASS]  DNS resolution
+  [PASS]  default route exists
+  [PASS]  no tc latency rules on eth0
+
+Result: 6 passed  2 failed
+=== Connectivity Check Wed Jun 17 05:22:09 UTC 2026 ===
+  [FAIL]  ping gateway (10.0.0.1)
+  [PASS]  ping DB (10.0.2.10)
+  [FAIL]  ping Internet (8.8.8.8)
+  [FAIL]  port 5432 (PostgreSQL)
+  [PASS]  port 80 (HTTP internet)
+  [PASS]  DNS resolution
+  [PASS]  default route exists
+  [PASS]  no tc latency rules on eth0
+
+Result: 5 passed  3 failed
+
+--- vmstat ---
+procs -----------memory---------- ---swap-- -----io---- -system-- ------cpu-----
+ r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st
+ 0  0      0 7076892  32164 758464    0    0    61   279   44   57  1  0 98  1  0
+ 0  0      0 7076892  32164 758516    0    0     0     0   39   53  0  0 100  0  0
+ 0  0      0 7076892  32164 758516    0    0     0     0   29   53  0  0 100  0  0
+ 0  0      0 7076892  32164 758516    0    0     0     0   27   47  0  0 100  0  0
+ 0  0      0 7076892  32164 758516    0    0     0     0   29   54  0  0 100  0  0
+
+--- vmstat ---
+procs -----------memory---------- ---swap-- -----io---- -system-- ------cpu-----
+ r  b   swpd   free   buff  cache   si   so    bi    bo   in   cs us sy id wa st
+ 0  0      0 7044456  34684 760500    0    0    41   190   42   55  0  0 99  1  0
+ 0  0      0 7044456  34684 760504    0    0     0    24   94   88  0  0 99  0  0
+ 0  0      0 7044456  34684 760504    0    0     0     0   33   49  0  0 100  0  0
+ 0  0      0 7044456  34684 760504    0    0     0     0   25   46  0  0 100  0  0
+ 0  0      0 7044456  34684 760504    0    0     0     0   61   85  0  0 100  0  0
+
+--- top ---
+top - 04:51:42 up  1:04,  2 users,  load average: 0.00, 0.00, 0.00
+Tasks: 121 total,   1 running, 120 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  3.1 sy,  0.0 ni, 96.9 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :   7939.7 total,   6910.3 free,    257.2 used,    772.3 buff/cache
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.   7426.3 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      1 root      20   0  167932  13504   8404 S   0.0   0.2   0:04.20 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_wo+
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+      9 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     12 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     13 root      20   0       0      0      0 I   0.0   0.0   0:00.00 rcu_tas+
+     14 root      20   0       0      0      0 I   0.0   0.0   0:00.00 rcu_tas+
+     15 root      20   0       0      0      0 S   0.0   0.0   0:00.04 ksoftir+
+     16 root      20   0       0      0      0 I   0.0   0.0   0:00.17 rcu_sch+
+     17 root      rt   0       0      0      0 S   0.0   0.0   0:00.02 migrati+
+     18 root     -51   0       0      0      0 S   0.0   0.0   0:00.00 idle_in+
+     19 root      20   0       0      0      0 S   0.0   0.0   0:00.00 cpuhp/0
+     20 root      20   0       0      0      0 S   0.0   0.0   0:00.00 cpuhp/1
+     21 root     -51   0       0      0      0 S   0.0   0.0   0:00.00 idle_in+
+     22 root      rt   0       0      0      0 S   0.0   0.0   0:00.84 migrati+
+     23 root      20   0       0      0      0 S   0.0   0.0   0:00.06 ksoftir+
+     25 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     26 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kdevtmp+
+     27 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     28 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kauditd
+     29 root      20   0       0      0      0 S   0.0   0.0   0:00.00 khungta+
+     30 root      20   0       0      0      0 S   0.0   0.0   0:00.00 oom_rea+
+     32 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     34 root      20   0       0      0      0 S   0.0   0.0   0:00.15 kcompac+
+     35 root      25   5       0      0      0 S   0.0   0.0   0:00.00 ksmd
+     37 root      39  19       0      0      0 S   0.0   0.0   0:00.08 khugepa+
+     38 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     39 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     40 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+
+--- top ---
+top - 05:22:34 up  1:35,  2 users,  load average: 0.00, 0.00, 0.00
+Tasks: 124 total,   1 running, 123 sleeping,   0 stopped,   0 zombie
+%Cpu(s):  0.0 us,  0.0 sy,  0.0 ni,100.0 id,  0.0 wa,  0.0 hi,  0.0 si,  0.0 st
+MiB Mem :   7939.7 total,   6879.1 free,    284.0 used,    776.6 buff/cache
+MiB Swap:      0.0 total,      0.0 free,      0.0 used.   7399.1 avail Mem 
+
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      1 root      20   0  167932  13504   8404 S   0.0   0.2   0:04.24 systemd
+      2 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kthreadd
+      3 root      20   0       0      0      0 S   0.0   0.0   0:00.00 pool_wo+
+      4 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+      5 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+      6 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+      7 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+      9 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     12 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     13 root      20   0       0      0      0 I   0.0   0.0   0:00.00 rcu_tas+
+     14 root      20   0       0      0      0 I   0.0   0.0   0:00.00 rcu_tas+
+     15 root      20   0       0      0      0 S   0.0   0.0   0:00.05 ksoftir+
+     16 root      20   0       0      0      0 I   0.0   0.0   0:00.25 rcu_sch+
+     17 root      rt   0       0      0      0 S   0.0   0.0   0:00.04 migrati+
+     18 root     -51   0       0      0      0 S   0.0   0.0   0:00.00 idle_in+
+     19 root      20   0       0      0      0 S   0.0   0.0   0:00.00 cpuhp/0
+     20 root      20   0       0      0      0 S   0.0   0.0   0:00.00 cpuhp/1
+     21 root     -51   0       0      0      0 S   0.0   0.0   0:00.00 idle_in+
+     22 root      rt   0       0      0      0 S   0.0   0.0   0:00.85 migrati+
+     23 root      20   0       0      0      0 S   0.0   0.0   0:00.09 ksoftir+
+     25 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     26 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kdevtmp+
+     27 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     28 root      20   0       0      0      0 S   0.0   0.0   0:00.00 kauditd
+     29 root      20   0       0      0      0 S   0.0   0.0   0:00.00 khungta+
+     30 root      20   0       0      0      0 S   0.0   0.0   0:00.00 oom_rea+
+     32 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     34 root      20   0       0      0      0 S   0.0   0.0   0:00.22 kcompac+
+     35 root      25   5       0      0      0 S   0.0   0.0   0:00.00 ksmd
+     37 root      39  19       0      0      0 S   0.0   0.0   0:00.11 khugepa+
+     38 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     39 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+     40 root       0 -20       0      0      0 I   0.0   0.0   0:00.00 kworker+
+
+--- ps-cpu ---
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.1  0.1 167932 13504 ?        Ss   03:47   0:04 /sbin/init
+root        1397  0.1  0.4 408784 33696 ?        Sl   03:47   0:04 /usr/bin/python3 -u bin/WALinuxAgent-2.15.2.1-py3.12.egg -run-exth
+andlers
+root           2  0.0  0.0      0     0 ?        S    03:47   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        S    03:47   0:00 [pool_workqueue_release]
+root           4  0.0  0.0      0     0 ?        I<   03:47   0:00 [kworker/R-rcu_g]
+root           5  0.0  0.0      0     0 ?        I<   03:47   0:00 [kworker/R-rcu_p]
+root           6  0.0  0.0      0     0 ?        I<   03:47   0:00 [kworker/R-slub_]
+root           7  0.0  0.0      0     0 ?        I<   03:47   0:00 [kworker/R-netns]
+root           9  0.0  0.0      0     0 ?        I<   03:47   0:00 [kworker/0:0H-events_highpri]
+root          12  0.0  0.0      0     0 ?        I<   03:47   0:00 [kworker/R-mm_pe]
+root          13  0.0  0.0      0     0 ?        I    03:47   0:00 [rcu_tasks_rude_kthread]
+root          14  0.0  0.0      0     0 ?        I    03:47   0:00 [rcu_tasks_trace_kthread]
+root          15  0.0  0.0      0     0 ?        S    03:47   0:00 [ksoftirqd/0]
+root          16  0.0  0.0      0     0 ?        I    03:47   0:00 [rcu_sched]
+
+--- ps-cpu ---
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root        1397  0.1  0.4 408784 33812 ?        Sl   03:47   0:06 /usr/bin/python3 -u bin/WALinuxAgent-2.15.2.1-py3.12.egg -run-exth
+andlers
+root           1  0.0  0.1 167932 13504 ?        Ss   03:47   0:04 /sbin/init
+root           2  0.0  0.0      0     0 ?        S    03:47   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        S    03:47   0:00 [pool_workqueue_release]
+root           4  0.0  0.0      0     0 ?        I<   03:47   0:00 [kworker/R-rcu_g]
+root           5  0.0  0.0      0     0 ?        I<   03:47   0:00 [kworker/R-rcu_p]
+root           6  0.0  0.0      0     0 ?        I<   03:47   0:00 [kworker/R-slub_]
+root           7  0.0  0.0      0     0 ?        I<   03:47   0:00 [kworker/R-netns]
+root           9  0.0  0.0      0     0 ?        I<   03:47   0:00 [kworker/0:0H-events_highpri]
+root          12  0.0  0.0      0     0 ?        I<   03:47   0:00 [kworker/R-mm_pe]
+root          13  0.0  0.0      0     0 ?        I    03:47   0:00 [rcu_tasks_rude_kthread]
+root          14  0.0  0.0      0     0 ?        I    03:47   0:00 [rcu_tasks_trace_kthread]
+root          15  0.0  0.0      0     0 ?        S    03:47   0:00 [ksoftirqd/0]
+root          16  0.0  0.0      0     0 ?        I    03:47   0:00 [rcu_sched]
+
+--- free ---
+               total        used        free      shared  buff/cache   available
+Mem:            7939         257        6910           3         772        7426
+Swap:              0           0           0
+
+--- free ---
+               total        used        free      shared  buff/cache   available
+Mem:            7939         284        6879           3         776        7399
+Swap:              0           0           0
+
+--- ss-summary ---
+Total: 155
+TCP:   6 (estab 1, closed 2, orphaned 0, timewait 2)
+
+Transport Total     IP        IPv6
+RAW  1         0         1        
+UDP  4         3         1        
+TCP  4         3         1        
+INET  9         6         3        
+FRAG  0         0         0        
+
+
+--- ss-summary ---
+Total: 155
+TCP:   5 (estab 1, closed 1, orphaned 0, timewait 1)
+
+Transport Total     IP        IPv6
+RAW  1         0         1        
+UDP  4         3         1        
+TCP  4         3         1        
+INET  9         6         3        
+FRAG  0         0         0        
+
+
+--- journal ---
+Jun 17 04:17:11 vm-app systemd[1]: Starting Update APT News...
+Jun 17 04:17:11 vm-app systemd[1]: Starting Update the local ESM caches...
+Jun 17 04:17:11 vm-app systemd[1]: apt-news.service: Deactivated successfully.
+Jun 17 04:17:11 vm-app systemd[1]: Finished Update APT News.
+Jun 17 04:17:12 vm-app systemd[1]: esm-cache.service: Deactivated successfully.
+Jun 17 04:17:12 vm-app systemd[1]: Finished Update the local ESM caches.
+Jun 17 04:18:05 vm-app python3[1397]: 2026-06-17T04:18:05.540639Z INFO ExtHandler ExtHandler [HEARTBEAT] Agent WALinuxAgent-2.15.2.1 
+is running as the goal state agent [DEBUG HeartbeatCounter: 1;HeartbeatId: 654CF3CD-5E19-4695-BCA0-EAC306D59279;UpdateGSErrors: 0;Aut
+oUpdate: 1;UpdateMode: SelfUpdate;]
+Jun 17 04:20:02 vm-app systemd[1]: Starting system activity accounting tool...
+Jun 17 04:20:02 vm-app systemd[1]: sysstat-collect.service: Deactivated successfully.
+Jun 17 04:20:02 vm-app systemd[1]: Finished system activity accounting tool.
+Jun 17 04:25:01 vm-app CRON[3529]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jun 17 04:25:01 vm-app CRON[3530]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Jun 17 04:25:01 vm-app CRON[3529]: pam_unix(cron:session): session closed for user root
+Jun 17 04:30:16 vm-app systemd[1]: Starting system activity accounting tool...
+Jun 17 04:30:16 vm-app systemd[1]: sysstat-collect.service: Deactivated successfully.
+Jun 17 04:30:16 vm-app systemd[1]: Finished system activity accounting tool.
+Jun 17 04:35:01 vm-app CRON[3547]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jun 17 04:35:01 vm-app CRON[3548]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Jun 17 04:35:01 vm-app CRON[3547]: pam_unix(cron:session): session closed for user root
+Jun 17 04:40:16 vm-app systemd[1]: Starting system activity accounting tool...
+Jun 17 04:40:16 vm-app systemd[1]: sysstat-collect.service: Deactivated successfully.
+Jun 17 04:40:16 vm-app systemd[1]: Finished system activity accounting tool.
+Jun 17 04:45:01 vm-app CRON[3564]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jun 17 04:45:01 vm-app CRON[3565]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Jun 17 04:45:01 vm-app CRON[3564]: pam_unix(cron:session): session closed for user root
+Jun 17 04:48:06 vm-app python3[1397]: 2026-06-17T04:48:06.853505Z INFO ExtHandler ExtHandler Downloading agent manifest
+Jun 17 04:48:06 vm-app python3[1397]: 2026-06-17T04:48:06.898318Z INFO ExtHandler ExtHandler [HEARTBEAT] Agent WALinuxAgent-2.15.2.1 
+is running as the goal state agent [DEBUG HeartbeatCounter: 2;HeartbeatId: 654CF3CD-5E19-4695-BCA0-EAC306D59279;UpdateGSErrors: 0;Aut
+oUpdate: 1;UpdateMode: SelfUpdate;]
+Jun 17 04:50:16 vm-app systemd[1]: Starting system activity accounting tool...
+Jun 17 04:50:16 vm-app systemd[1]: sysstat-collect.service: Deactivated successfully.
+Jun 17 04:50:16 vm-app systemd[1]: Finished system activity accounting tool.
+
+--- journal ---
+Jun 17 05:01:48 vm-app su[2205]: pam_unix(su:session): session closed for user root
+Jun 17 05:01:48 vm-app sudo[2203]: pam_unix(sudo:session): session closed for user root
+Jun 17 05:01:48 vm-app sshd[2193]: Received disconnect from 10.0.3.5 port 49234:11: Bye
+Jun 17 05:01:48 vm-app sshd[2193]: Disconnected from user labadmin 10.0.3.5 port 49234
+Jun 17 05:01:48 vm-app sshd[2128]: pam_unix(sshd:session): session closed for user labadmin
+Jun 17 05:01:48 vm-app systemd-logind[782]: Session 6 logged out. Waiting for processes to exit.
+Jun 17 05:03:17 vm-app sshd[4555]: Accepted password for labadmin from 10.0.3.5 port 50072 ssh2
+Jun 17 05:03:17 vm-app sshd[4555]: pam_unix(sshd:session): session opened for user labadmin(uid=1000) by (uid=0)
+Jun 17 05:03:17 vm-app systemd-logind[782]: New session 13 of user labadmin.
+Jun 17 05:03:17 vm-app systemd[1]: Started Session 13 of User labadmin.
+Jun 17 05:05:01 vm-app CRON[4831]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jun 17 05:05:01 vm-app CRON[4832]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Jun 17 05:05:01 vm-app CRON[4831]: pam_unix(cron:session): session closed for user root
+Jun 17 05:10:16 vm-app systemd[1]: Starting system activity accounting tool...
+Jun 17 05:10:16 vm-app systemd[1]: sysstat-collect.service: Deactivated successfully.
+Jun 17 05:10:16 vm-app systemd[1]: Finished system activity accounting tool.
+Jun 17 05:15:01 vm-app CRON[6048]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jun 17 05:15:01 vm-app CRON[6049]: (root) CMD (command -v debian-sa1 > /dev/null && debian-sa1 1 1)
+Jun 17 05:15:01 vm-app CRON[6048]: pam_unix(cron:session): session closed for user root
+Jun 17 05:17:01 vm-app CRON[6308]: pam_unix(cron:session): session opened for user root(uid=0) by (uid=0)
+Jun 17 05:17:01 vm-app CRON[6309]: (root) CMD (   cd / && run-parts --report /etc/cron.hourly)
+Jun 17 05:17:01 vm-app CRON[6308]: pam_unix(cron:session): session closed for user root
+Jun 17 05:18:10 vm-app python3[1397]: 2026-06-17T05:18:10.063794Z INFO ExtHandler ExtHandler [HEARTBEAT] Agent WALinuxAgent-2.15.2.1 
+is running as the goal state agent [DEBUG HeartbeatCounter: 3;HeartbeatId: 654CF3CD-5E19-4695-BCA0-EAC306D59279;UpdateGSErrors: 0;Aut
+oUpdate: 1;UpdateMode: SelfUpdate;]
+Jun 17 05:20:16 vm-app systemd[1]: Starting system activity accounting tool...
+Jun 17 05:20:16 vm-app systemd[1]: sysstat-collect.service: Deactivated successfully.
+Jun 17 05:20:16 vm-app systemd[1]: Finished system activity accounting tool.
+Jun 17 05:21:55 vm-app sudo[6771]: labadmin : TTY=pts/0 ; PWD=/home/labadmin ; USER=root ; COMMAND=/usr/bin/su
+Jun 17 05:21:55 vm-app sudo[6771]: pam_unix(sudo:session): session opened for user root(uid=0) by labadmin(uid=1000)
+Jun 17 05:21:55 vm-app su[6773]: (to root) root on pts/1
+Jun 17 05:21:55 vm-app su[6773]: pam_unix(su:session): session opened for user root(uid=0) by labadmin(uid=0)
+
+--- ip-route ---
+default via 10.0.1.1 dev eth0 proto dhcp src 10.0.1.10 metric 100 
+10.0.1.0/24 dev eth0 proto kernel scope link src 10.0.1.10 metric 100 
+10.0.1.1 dev eth0 proto dhcp scope link src 10.0.1.10 metric 100 
+168.63.129.16 via 10.0.1.1 dev eth0 proto dhcp src 10.0.1.10 metric 100 
+169.254.169.254 via 10.0.1.1 dev eth0 proto dhcp src 10.0.1.10 metric 100 
+local 10.0.1.10 dev eth0 table local proto kernel scope host src 10.0.1.10 
+broadcast 10.0.1.255 dev eth0 table local proto kernel scope link src 10.0.1.10 
+local 127.0.0.0/8 dev lo table local proto kernel scope host src 127.0.0.1 
+local 127.0.0.1 dev lo table local proto kernel scope host src 127.0.0.1 
+broadcast 127.255.255.255 dev lo table local proto kernel scope link src 127.0.0.1 
+::1 dev lo proto kernel metric 256 pref medium
+fe80::/64 dev eth0 proto kernel metric 256 pref medium
+local ::1 dev lo table local proto kernel metric 0 pref medium
+local fe80::7e1e:52ff:fe17:b07c dev eth0 table local proto kernel metric 0 pref medium
+multicast ff00::/8 dev eth0 table local proto kernel metric 256 pref medium
+
+--- ip-route ---
+default via 10.0.1.1 dev eth0 proto dhcp src 10.0.1.10 metric 100 
+10.0.1.0/24 dev eth0 proto kernel scope link src 10.0.1.10 metric 100 
+10.0.1.1 dev eth0 proto dhcp scope link src 10.0.1.10 metric 100 
+168.63.129.16 via 10.0.1.1 dev eth0 proto dhcp src 10.0.1.10 metric 100 
+169.254.169.254 via 10.0.1.1 dev eth0 proto dhcp src 10.0.1.10 metric 100 
+local 10.0.1.10 dev eth0 table local proto kernel scope host src 10.0.1.10 
+broadcast 10.0.1.255 dev eth0 table local proto kernel scope link src 10.0.1.10 
+local 127.0.0.0/8 dev lo table local proto kernel scope host src 127.0.0.1 
+local 127.0.0.1 dev lo table local proto kernel scope host src 127.0.0.1 
+broadcast 127.255.255.255 dev lo table local proto kernel scope link src 127.0.0.1 
+::1 dev lo proto kernel metric 256 pref medium
+fe80::/64 dev eth0 proto kernel metric 256 pref medium
+local ::1 dev lo table local proto kernel metric 0 pref medium
+local fe80::7e1e:52ff:fe17:b07c dev eth0 table local proto kernel metric 0 pref medium
+multicast ff00::/8 dev eth0 table local proto kernel metric 256 pref medium
+
+--- tc-rules ---
+qdisc mq 0: root 
+qdisc fq_codel 0: parent :2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+qdisc fq_codel 0: parent :1 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+
+--- tc-rules ---
+qdisc mq 0: root 
+qdisc fq_codel 0: parent :2 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+qdisc fq_codel 0: parent :1 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+
+root@vm-app:/home/labadmin# 
+root@vm-app:/home/labadmin# # The bundle shows all evidence in one block — copy the output for AI
+root@vm-app:/home/labadmin# echo 'Bundle complete — copy ALL output above and paste into AI'
+Bundle complete — copy ALL output above and paste into AI
+root@vm-app:/home/labadmin# 
+root@vm-app:/home/labadmin# 
+root@vm-app:/home/labadmin# tail -f /opt/lab/evidence/db-monitor.log
+
+Bundle saved: /opt/lab/evidence/bundle_202
