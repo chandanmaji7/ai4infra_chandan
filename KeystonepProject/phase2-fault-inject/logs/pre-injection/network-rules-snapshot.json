@@ -1,0 +1,5 @@
+﻿{
+  "defaultAction": "Allow",
+  "ipRules": [],
+  "publicNetworkAccess": "Enabled"
+}

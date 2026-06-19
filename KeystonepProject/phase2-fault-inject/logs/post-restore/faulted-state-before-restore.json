@@ -1,0 +1,10 @@
+﻿{
+  "defaultAction": "Deny",
+  "ipRules": [
+    {
+      "action": "Allow",
+      "ipAddressOrRange": "192.0.2.250"
+    }
+  ],
+  "publicAccess": "Disabled"
+}

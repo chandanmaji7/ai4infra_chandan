@@ -1,0 +1,20 @@
+﻿{
+    "gate":  "VERIFY-restore-gate",
+    "timestamp":  "2026-06-19T13:05:07.1395161+00:00",
+    "durationSeconds":  108,
+    "status":  "PASSED",
+    "storageAccount":  "stfinbridgebmcmc6",
+    "resourceGroup":  "rg-aiinfra-chandan",
+    "checks":  {
+                   "restoreScriptExists":  true,
+                   "azCliLoggedIn":  true,
+                   "baselineHttpStatus":  400,
+                   "faultApplied":  true,
+                   "restoreScriptExitCode":  0,
+                   "accessRestoredToBaseline":  true,
+                   "defaultActionRestored":  true,
+                   "endpointReachableAfter":  true,
+                   "postRestoreHttpStatus":  400
+               },
+    "nextStep":  "GATE PASSED -- safe to run FAULT-inject-storage-io.ps1"
+}

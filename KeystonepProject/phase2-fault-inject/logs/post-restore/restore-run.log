@@ -1,0 +1,39 @@
+﻿
+[2026-06-19 13:12:04] Restore script started
+[2026-06-19 13:12:04] ResourceGroup  : rg-aiinfra-chandan
+[2026-06-19 13:12:04] SnapshotFile   : C:\Users\labuser\Documents\Training\KeystonepProject\phase2-fault-inject\logs\pre-injection\network-rules-snapshot.json
+[2026-06-19 13:12:04] LogDir         : C:\Users\labuser\Documents\Training\KeystonepProject\phase2-fault-inject\logs\post-restore
+[2026-06-19 13:12:04] --- STEP 1: Discover storage account name ---
+[2026-06-19 13:12:04] Using provided StorageAccount: stfinbridgebmcmc6
+[2026-06-19 13:12:04] --- STEP 2: Capture current (faulted) state ---
+[2026-06-19 13:12:07] Faulted state captured:
+[2026-06-19 13:12:07] {   "defaultAction": "Deny",   "ipRules": [     {       "action": "Allow",       "ipAddressOrRange": "192.0.2.250"     }   ],   "publicAccess": "Disabled" }
+[2026-06-19 13:12:07] --- STEP 3: Load pre-injection snapshot ---
+[2026-06-19 13:12:07] Snapshot found. Restoring to original config.
+[2026-06-19 13:12:07]   Original publicNetworkAccess : Enabled
+[2026-06-19 13:12:07]   Original defaultAction       : Allow
+[2026-06-19 13:12:07]   Original ipRules count       : 0
+[2026-06-19 13:12:07] --- STEP 4: Restore public network access ---
+[2026-06-19 13:12:07] Setting publicNetworkAccess to: Enabled
+[2026-06-19 13:12:11] Public network access restored.
+[2026-06-19 13:12:11] --- STEP 5: Restore network default action ---
+[2026-06-19 13:12:12] Setting network default action to: Allow
+[2026-06-19 13:12:15] Network default action restored.
+[2026-06-19 13:12:15] --- STEP 6: Remove fault-injected network rules ---
+[2026-06-19 13:12:18] Removed fault-injected sentinel rule (192.0.2.250).
+[2026-06-19 13:12:18] --- STEP 7: Waiting 30s for Azure control plane propagation ---
+[2026-06-19 13:12:48] Propagation wait complete.
+[2026-06-19 13:12:48] --- STEP 8: Post-restore health probe ---
+[2026-06-19 13:12:51] Post-restore state:
+[2026-06-19 13:12:52]   publicNetworkAccess : Enabled
+[2026-06-19 13:12:52]   defaultAction       : Allow
+[2026-06-19 13:12:52]   provisioningState   : Succeeded
+[2026-06-19 13:12:52] Probing blob endpoint: https://stfinbridgebmcmc6.blob.core.windows.net/?comp=properties
+[2026-06-19 13:12:53] Blob endpoint HTTP status : 400  (400=reachable/healthy, 0=blocked)
+[2026-06-19 13:12:53] Probe round-trip latency  : 4346ms
+[2026-06-19 13:12:53] Probing authenticated blob list operation...
+[2026-06-19 13:12:55] Container list succeeded: 1 container(s)
+[2026-06-19 13:12:55] --- STEP 9: Evaluate restore outcome ---
+[2026-06-19 13:12:55] RESTORE PASSED
+[2026-06-19 13:12:55] Restore log saved to: C:\Users\labuser\Documents\Training\KeystonepProject\phase2-fault-inject\logs\post-restore\restore-run.log
+[2026-06-19 13:12:55] Post-restore state saved to: C:\Users\labuser\Documents\Training\KeystonepProject\phase2-fault-inject\logs\post-restore\post-restore-state.json

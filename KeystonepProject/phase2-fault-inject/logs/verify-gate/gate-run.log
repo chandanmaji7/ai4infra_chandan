@@ -1,0 +1,30 @@
+﻿
+[2026-06-19 13:03:18] Gate started at: 06/19/2026 13:03:18
+[2026-06-19 13:03:18] --- CHECK 1: Restore script existence ---
+[2026-06-19 13:03:18] PASS: RESTORE-storage-io.ps1 found at C:\Users\labuser\Documents\Training\KeystonepProject\phase2-fault-inject\RESTORE-storage-io.ps1
+[2026-06-19 13:03:18] --- CHECK 2: Azure CLI auth and RG access ---
+[2026-06-19 13:03:19] Logged in as : traininguser109@labasservice.onmicrosoft.com
+[2026-06-19 13:03:19] Subscription : labs109
+[2026-06-19 13:03:19] --- CHECK 3: Discover storage account ---
+[2026-06-19 13:03:24] Auto-discovered StorageAccount: stfinbridgebmcmc6
+[2026-06-19 13:03:24] --- STEP 1: Capture baseline state ---
+[2026-06-19 13:03:29] Baseline publicNetworkAccess : Enabled
+[2026-06-19 13:03:29] Baseline defaultAction       : Allow
+[2026-06-19 13:03:29] Baseline ipRules count       : 0
+[2026-06-19 13:03:30] Baseline blob endpoint HTTP  : 400  (>=400 = reachable)
+[2026-06-19 13:03:30] --- STEP 2: Inject minimal controlled fault ---
+[2026-06-19 13:03:30] Setting publicNetworkAccess = Disabled (minimal controlled fault)...
+[2026-06-19 13:03:33] Fault applied. Waiting 20s for propagation...
+[2026-06-19 13:03:56] POST-FAULT publicNetworkAccess : Disabled
+[2026-06-19 13:03:56] POST-FAULT blob endpoint HTTP  : 400  (0 or 403 = fault active)
+[2026-06-19 13:03:56] Fault confirmed active: publicNetworkAccess=Disabled
+[2026-06-19 13:03:56] --- STEP 3: Invoke RESTORE-storage-io.ps1 ---
+[2026-06-19 13:03:56] Calling restore script now...
+[2026-06-19 13:04:49] Restore script exit code: 0
+[2026-06-19 13:04:49] --- STEP 4: Verify restore outcome ---
+[2026-06-19 13:05:07] POST-RESTORE publicNetworkAccess : Enabled
+[2026-06-19 13:05:07] POST-RESTORE defaultAction       : Allow
+[2026-06-19 13:05:07] POST-RESTORE blob endpoint HTTP  : 400
+[2026-06-19 13:05:07] --- STEP 5: Write gate-result.json ---
+[2026-06-19 13:05:07] Gate result saved to: C:\Users\labuser\Documents\Training\KeystonepProject\phase2-fault-inject\logs\verify-gate\gate-result.json
+[2026-06-19 13:05:07] GRADED GATE: PASSED

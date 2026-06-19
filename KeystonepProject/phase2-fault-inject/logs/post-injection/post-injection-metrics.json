@@ -1,0 +1,148 @@
+﻿{
+    "label":  "post-injection",
+    "timestamp":  "2026-06-19 13:07:39",
+    "metrics":  {
+                    "accountState":  {
+                                         "defaultAction":  "Deny",
+                                         "ipRules":  [
+                                                         {
+                                                             "action":  "Allow",
+                                                             "ipAddressOrRange":  "192.0.2.250"
+                                                         }
+                                                     ],
+                                         "provisioningState":  "Succeeded",
+                                         "publicAccess":  "Disabled"
+                                     },
+                    "blobProbe":  {
+                                      "Status":  400,
+                                      "Ms":  194,
+                                      "Reachable":  true
+                                  },
+                    "azureMonitor":  {
+                                         "cost":  12,
+                                         "interval":  "PT1M",
+                                         "namespace":  "Microsoft.Storage/storageAccounts",
+                                         "resourceregion":  "eastus",
+                                         "timespan":  "2026-06-19T13:02:44Z/2026-06-19T13:07:44Z",
+                                         "value":  [
+                                                       {
+                                                           "displayDescription":  "The average end-to-end latency of successful requests made to a storage service or the specified API operation, in milliseconds. This value includes the required processing time within Azure Storage to read the request, send the response, and receive acknowledgment of the response.",
+                                                           "errorCode":  "Success",
+                                                           "id":  "/subscriptions/8e6da932-e3d9-46ad-aec4-c34cc1f08809/resourceGroups/rg-aiinfra-chandan/providers/Microsoft.Storage/storageAccounts/stfinbridgebmcmc6/providers/Microsoft.Insights/metrics/SuccessE2ELatency",
+                                                           "name":  {
+                                                                        "localizedValue":  "Success E2E Latency",
+                                                                        "value":  "SuccessE2ELatency"
+                                                                    },
+                                                           "resourceGroup":  "rg-aiinfra-chandan",
+                                                           "timeseries":  [
+                                                                              {
+                                                                                  "data":  [
+                                                                                               {
+                                                                                                   "timeStamp":  "2026-06-19T13:02:00Z"
+                                                                                               },
+                                                                                               {
+                                                                                                   "timeStamp":  "2026-06-19T13:03:00Z"
+                                                                                               },
+                                                                                               {
+                                                                                                   "timeStamp":  "2026-06-19T13:04:00Z"
+                                                                                               },
+                                                                                               {
+                                                                                                   "average":  603.0,
+                                                                                                   "timeStamp":  "2026-06-19T13:05:00Z"
+                                                                                               },
+                                                                                               {
+                                                                                                   "timeStamp":  "2026-06-19T13:06:00Z"
+                                                                                               }
+                                                                                           ],
+                                                                                  "metadatavalues":  [
+
+                                                                                                     ]
+                                                                              }
+                                                                          ],
+                                                           "type":  "Microsoft.Insights/metrics",
+                                                           "unit":  "MilliSeconds"
+                                                       },
+                                                       {
+                                                           "displayDescription":  "The number of requests made to a storage service or the specified API operation. This number includes successful and failed requests, as well as requests which produced errors. Use ResponseType dimension for the number of different type of response.",
+                                                           "errorCode":  "Success",
+                                                           "id":  "/subscriptions/8e6da932-e3d9-46ad-aec4-c34cc1f08809/resourceGroups/rg-aiinfra-chandan/providers/Microsoft.Storage/storageAccounts/stfinbridgebmcmc6/providers/Microsoft.Insights/metrics/Transactions",
+                                                           "name":  {
+                                                                        "localizedValue":  "Transactions",
+                                                                        "value":  "Transactions"
+                                                                    },
+                                                           "resourceGroup":  "rg-aiinfra-chandan",
+                                                           "timeseries":  [
+                                                                              {
+                                                                                  "data":  [
+                                                                                               {
+                                                                                                   "timeStamp":  "2026-06-19T13:02:00Z",
+                                                                                                   "total":  0.0
+                                                                                               },
+                                                                                               {
+                                                                                                   "timeStamp":  "2026-06-19T13:03:00Z",
+                                                                                                   "total":  0.0
+                                                                                               },
+                                                                                               {
+                                                                                                   "timeStamp":  "2026-06-19T13:04:00Z",
+                                                                                                   "total":  1.0
+                                                                                               },
+                                                                                               {
+                                                                                                   "timeStamp":  "2026-06-19T13:05:00Z",
+                                                                                                   "total":  3.0
+                                                                                               },
+                                                                                               {
+                                                                                                   "timeStamp":  "2026-06-19T13:06:00Z",
+                                                                                                   "total":  7.0
+                                                                                               }
+                                                                                           ],
+                                                                                  "metadatavalues":  [
+
+                                                                                                     ]
+                                                                              }
+                                                                          ],
+                                                           "type":  "Microsoft.Insights/metrics",
+                                                           "unit":  "Count"
+                                                       },
+                                                       {
+                                                           "displayDescription":  "The percentage of availability for the storage service or the specified API operation. Availability is calculated by taking the TotalBillableRequests value and dividing it by the number of applicable requests, including those that produced unexpected errors. All unexpected errors result in reduced availability for the storage service or the specified API operation.",
+                                                           "errorCode":  "Success",
+                                                           "id":  "/subscriptions/8e6da932-e3d9-46ad-aec4-c34cc1f08809/resourceGroups/rg-aiinfra-chandan/providers/Microsoft.Storage/storageAccounts/stfinbridgebmcmc6/providers/Microsoft.Insights/metrics/Availability",
+                                                           "name":  {
+                                                                        "localizedValue":  "Availability",
+                                                                        "value":  "Availability"
+                                                                    },
+                                                           "resourceGroup":  "rg-aiinfra-chandan",
+                                                           "timeseries":  [
+                                                                              {
+                                                                                  "data":  [
+                                                                                               {
+                                                                                                   "timeStamp":  "2026-06-19T13:02:00Z"
+                                                                                               },
+                                                                                               {
+                                                                                                   "timeStamp":  "2026-06-19T13:03:00Z"
+                                                                                               },
+                                                                                               {
+                                                                                                   "average":  100.0,
+                                                                                                   "timeStamp":  "2026-06-19T13:04:00Z"
+                                                                                               },
+                                                                                               {
+                                                                                                   "average":  100.0,
+                                                                                                   "timeStamp":  "2026-06-19T13:05:00Z"
+                                                                                               },
+                                                                                               {
+                                                                                                   "average":  100.0,
+                                                                                                   "timeStamp":  "2026-06-19T13:06:00Z"
+                                                                                               }
+                                                                                           ],
+                                                                                  "metadatavalues":  [
+
+                                                                                                     ]
+                                                                              }
+                                                                          ],
+                                                           "type":  "Microsoft.Insights/metrics",
+                                                           "unit":  "Percent"
+                                                       }
+                                                   ]
+                                     }
+                }
+}

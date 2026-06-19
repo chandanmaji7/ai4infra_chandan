@@ -1,0 +1,103 @@
+[2026-06-19 13:05:23] Fault injection started: 06/19/2026 13:05:23
+[2026-06-19 13:05:23] Target RG      : rg-aiinfra-chandan
+[2026-06-19 13:05:23] Fault duration : 300 seconds (max 300)
+[2026-06-19 13:05:23] Log base       : C:\Users\labuser\Documents\Training\KeystonepProject\phase2-fault-inject\logs
+[2026-06-19 13:05:23] --- SAFETY GATE: Checking VERIFY-restore-gate result ---
+[2026-06-19 13:05:23] SAFETY GATE PASSED: gate-result.json status = PASSED
+[2026-06-19 13:05:23] --- Discover storage account ---
+[2026-06-19 13:05:26] Discovered StorageAccount: stfinbridgebmcmc6
+[2026-06-19 13:05:26] ====================================================
+[2026-06-19 13:05:26]   PHASE A -- PRE-INJECTION METRICS
+[2026-06-19 13:05:26] ====================================================
+[2026-06-19 13:05:28] Network rules snapshot saved to: C:\Users\labuser\Documents\Training\KeystonepProject\phase2-fault-inject\logs\pre-injection\network-rules-snapshot.json
+[2026-06-19 13:05:28] PRE-INJECTION state:
+[2026-06-19 13:05:29]   publicNetworkAccess : Enabled
+[2026-06-19 13:05:29]   defaultAction       : Allow
+[2026-06-19 13:05:29]   ipRules count       : 0
+[2026-06-19 13:05:38] PRE-INJECTION SUMMARY: [pre-injection] HTTP=400 Latency=219ms publicAccess=Enabled defaultAction=Allow
+[2026-06-19 13:05:38] Running 5-probe baseline latency check...
+[2026-06-19 13:05:39]   Probe 1 : HTTP=400  Latency=218ms  Reachable=True
+[2026-06-19 13:05:40]   Probe 2 : HTTP=400  Latency=218ms  Reachable=True
+[2026-06-19 13:05:41]   Probe 3 : HTTP=400  Latency=217ms  Reachable=True
+[2026-06-19 13:05:42]   Probe 4 : HTTP=400  Latency=217ms  Reachable=True
+[2026-06-19 13:05:44]   Probe 5 : HTTP=400  Latency=218ms  Reachable=True
+[2026-06-19 13:06:41] Fault injection started: 06/19/2026 13:06:41
+[2026-06-19 13:06:41] Target RG      : rg-aiinfra-chandan
+[2026-06-19 13:06:41] Fault duration : 300 seconds (max 300)
+[2026-06-19 13:06:41] Log base       : C:\Users\labuser\Documents\Training\KeystonepProject\phase2-fault-inject\logs
+[2026-06-19 13:06:41] --- SAFETY GATE: Checking VERIFY-restore-gate result ---
+[2026-06-19 13:06:41] SAFETY GATE PASSED: gate-result.json status = PASSED
+[2026-06-19 13:06:41] --- Discover storage account ---
+[2026-06-19 13:06:44] Discovered StorageAccount: stfinbridgebmcmc6
+[2026-06-19 13:06:44] ====================================================
+[2026-06-19 13:06:44]   PHASE A -- PRE-INJECTION METRICS
+[2026-06-19 13:06:44] ====================================================
+[2026-06-19 13:06:47] Network rules snapshot saved to: C:\Users\labuser\Documents\Training\KeystonepProject\phase2-fault-inject\logs\pre-injection\network-rules-snapshot.json
+[2026-06-19 13:06:47] PRE-INJECTION state:
+[2026-06-19 13:06:47]   publicNetworkAccess : Enabled
+[2026-06-19 13:06:47]   defaultAction       : Allow
+[2026-06-19 13:06:47]   ipRules count       : 0
+[2026-06-19 13:06:56] PRE-INJECTION SUMMARY: [pre-injection] HTTP=400 Latency=219ms publicAccess=Enabled defaultAction=Allow
+[2026-06-19 13:06:56] Running 5-probe baseline latency check...
+[2026-06-19 13:06:56]   Probe 1 : HTTP=400  Latency=219ms  Reachable=True
+[2026-06-19 13:06:58]   Probe 2 : HTTP=400  Latency=217ms  Reachable=True
+[2026-06-19 13:06:59]   Probe 3 : HTTP=400  Latency=221ms  Reachable=True
+[2026-06-19 13:07:00]   Probe 4 : HTTP=400  Latency=217ms  Reachable=True
+[2026-06-19 13:07:02]   Probe 5 : HTTP=400  Latency=218ms  Reachable=True
+[2026-06-19 13:07:03] PRE-INJECTION avg latency: 218ms
+[2026-06-19 13:07:03] ====================================================
+[2026-06-19 13:07:03]   PHASE B -- FAULT INJECTION
+[2026-06-19 13:07:03] ====================================================
+[2026-06-19 13:07:03] INJECTING FAULT: IO bottleneck on stfinbridgebmcmc6
+[2026-06-19 13:07:03] [B1] Setting publicNetworkAccess = Disabled...
+[2026-06-19 13:07:06] [B1] Done.
+[2026-06-19 13:07:06] [B2] Setting networkRuleSet defaultAction = Deny...
+[2026-06-19 13:07:10] [B2] Done.
+[2026-06-19 13:07:10] [B3] Adding fault sentinel IP rule (192.0.2.250)...
+[2026-06-19 13:07:14] [B3] Sentinel rule added.
+[2026-06-19 13:07:14] Fault applied at: 06/19/2026 13:07:14
+[2026-06-19 13:07:14] Waiting 25s for Azure control plane propagation...
+[2026-06-19 13:07:39] ====================================================
+[2026-06-19 13:07:39]   PHASE C -- POST-INJECTION METRICS
+[2026-06-19 13:07:39] ====================================================
+[2026-06-19 13:07:46] POST-INJECTION SUMMARY: [post-injection] HTTP=400 Latency=194ms publicAccess=Disabled defaultAction=Deny
+[2026-06-19 13:07:46] Running 5-probe post-injection degradation check...
+[2026-06-19 13:07:46]   Probe 1 : HTTP=400  Latency=191ms  REACHABLE
+[2026-06-19 13:07:47]   Probe 2 : HTTP=400  Latency=196ms  REACHABLE
+[2026-06-19 13:07:49]   Probe 3 : HTTP=400  Latency=192ms  REACHABLE
+[2026-06-19 13:07:50]   Probe 4 : HTTP=400  Latency=191ms  REACHABLE
+[2026-06-19 13:07:51]   Probe 5 : HTTP=400  Latency=191ms  REACHABLE
+[2026-06-19 13:07:52] POST-INJECTION: 0/5 probes showed IO blocked/timeout
+[2026-06-19 13:07:55] FAULT VERIFIED: publicAccess=Disabled defaultAction=Deny
+[2026-06-19 13:07:55] ====================================================
+[2026-06-19 13:07:55]   PHASE D -- AUTO-RESTORE TIMER (300s)
+[2026-06-19 13:07:55] ====================================================
+[2026-06-19 13:07:55] Fault active for 52s since injection. Remaining window: 248s
+[2026-06-19 13:07:55] Restore will fire at: 06/19/2026 13:12:03
+[2026-06-19 13:08:25]   Fault window: 83s elapsed  |  218s until auto-restore
+[2026-06-19 13:08:55]   Fault window: 113s elapsed  |  188s until auto-restore
+[2026-06-19 13:09:25]   Fault window: 143s elapsed  |  158s until auto-restore
+[2026-06-19 13:09:55]   Fault window: 173s elapsed  |  128s until auto-restore
+[2026-06-19 13:10:25]   Fault window: 203s elapsed  |  98s until auto-restore
+[2026-06-19 13:10:55]   Fault window: 233s elapsed  |  68s until auto-restore
+[2026-06-19 13:11:25]   Fault window: 263s elapsed  |  38s until auto-restore
+[2026-06-19 13:11:55]   Fault window: 293s elapsed  |  8s until auto-restore
+[2026-06-19 13:12:03]   Fault window: 301s elapsed  |  0s until auto-restore
+[2026-06-19 13:12:03] 5-minute fault window expired. Triggering restore NOW.
+[2026-06-19 13:12:03] ====================================================
+[2026-06-19 13:12:03]   PHASE E -- RESTORE
+[2026-06-19 13:12:04] ====================================================
+[2026-06-19 13:12:04] Calling: C:\Users\labuser\Documents\Training\KeystonepProject\phase2-fault-inject\RESTORE-storage-io.ps1
+[2026-06-19 13:12:56] Restore script exit code: 0
+[2026-06-19 13:13:11] ====================================================
+[2026-06-19 13:13:11]   PHASE F -- POST-RESTORE METRICS
+[2026-06-19 13:13:11] ====================================================
+[2026-06-19 13:13:18] POST-RESTORE SUMMARY: [post-restore] HTTP=400 Latency=585ms publicAccess=Enabled defaultAction=Allow
+[2026-06-19 13:13:18] Running 5-probe post-restore recovery check...
+[2026-06-19 13:13:18]   Probe 1 : HTTP=400  Latency=192ms  Reachable=True
+[2026-06-19 13:13:20]   Probe 2 : HTTP=400  Latency=192ms  Reachable=True
+[2026-06-19 13:13:21]   Probe 3 : HTTP=400  Latency=191ms  Reachable=True
+[2026-06-19 13:13:22]   Probe 4 : HTTP=400  Latency=191ms  Reachable=True
+[2026-06-19 13:13:24]   Probe 5 : HTTP=400  Latency=192ms  Reachable=True
+[2026-06-19 13:13:25] POST-RESTORE avg latency   : 192ms  (baseline was 218ms)
+[2026-06-19 13:13:25] POST-RESTORE recovered     : 5/5 probes healthy
